@@ -1,0 +1,25 @@
+SỔ TÁCH BẠCH TIỀN — BẢN PWA CHO IPHONE
+
+Các tệp:
+- index.html: ứng dụng HTML gốc đã thêm cấu hình PWA.
+- manifest.webmanifest: thông tin cài đặt ứng dụng.
+- sw.js: bộ nhớ đệm để mở ứng dụng offline sau lần tải đầu.
+- icon-*.png: biểu tượng ứng dụng.
+
+CÁCH ĐƯA LÊN MẠNG:
+1. Đưa TOÀN BỘ các tệp trong thư mục này lên cùng một thư mục trên dịch vụ hosting hỗ trợ HTTPS.
+2. Mở URL HTTPS của ứng dụng bằng Safari trên iPhone.
+3. Chọn nút Chia sẻ > Thêm vào MH chính (Add to Home Screen) > Thêm.
+4. Mở ứng dụng từ biểu tượng mới tạo.
+
+SAO LƯU / KHÔI PHỤC:
+- Trong ứng dụng, vào Cài đặt > Sao lưu để tải file JSON.
+- Đưa file JSON sang thiết bị còn lại bằng AirDrop, iCloud Drive hoặc Files.
+- Trên thiết bị nhận, mở ứng dụng > Cài đặt > Khôi phục từ file sao lưu và chọn file JSON.
+- Khôi phục sẽ thay toàn bộ dữ liệu hiện tại trên thiết bị nhận. Hãy sao lưu dữ liệu hiện tại trước khi khôi phục.
+
+QUAN TRỌNG:
+- Mỗi thiết bị lưu dữ liệu riêng trong bộ nhớ trình duyệt. Không có đồng bộ tự động.
+- Chỉ dùng URL HTTPS; mở file HTML trực tiếp bằng file:// sẽ không bật đầy đủ tính năng PWA/offline.
+- Giữ file JSON sao lưu ở nơi an toàn. Không chia sẻ file này công khai vì có thể chứa dữ liệu tài chính cá nhân.
+- Lần đầu mở ứng dụng cần có Internet để tải ứng dụng và lưu bộ nhớ offline.
